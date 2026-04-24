@@ -73,14 +73,14 @@ if(!empty($_GET['quartos'])){
 
             <div class="col-lg-4">
                 <div class="d-flex justify-content-between align-items-end mb-2">
-                    <h5 class="fw-bold mb-0" style="color: #0d1440;"><i class="bi bi-star-fill text-warning me-1"></i> Destaques</h5>
+                    <h5 class="fw-bold mb-0" style="color: #0d1440;"><i class="bi bi-star-fill text-warning me-1"></i> Destaques de Lançamentos</h5>
                 </div>
                 
                 <div id="carrosselDestaques" class="carousel slide" data-bs-ride="carousel">
                     <div class="carousel-inner rounded-4 overflow-hidden shadow-sm" style="height: 310px; background-color: #f8f9fa;">
                         
                         <?php
-                        // Puxa do banco APENAS os imóveis marcados como destaque no painel
+                        
                         $destaques = $db->query("SELECT * FROM imoveis WHERE destaque = 'Sim' AND status != 'Vendido' ORDER BY idimovel DESC LIMIT 5");
                         $active = 'active'; 
                         
